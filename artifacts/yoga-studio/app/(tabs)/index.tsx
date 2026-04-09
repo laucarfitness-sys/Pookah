@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import {
   FlatList,
+  Image,
   Platform,
   StyleSheet,
   Text,
@@ -68,7 +69,11 @@ export default function HomeScreen() {
         }}
         ListHeaderComponent={
           <View style={styles.pageHeader}>
-            <Text style={[styles.greeting, { color: colors.mutedForeground }]}>Welcome back</Text>
+            <Image
+              source={require("@/assets/images/pookah-logo.png")}
+              style={styles.logo}
+              resizeMode="contain"
+            />
             <Text style={[styles.pageTitle, { color: colors.foreground }]}>Upcoming Classes</Text>
           </View>
         }
@@ -88,14 +93,15 @@ const styles = StyleSheet.create({
     marginBottom: 20,
     paddingTop: 8,
   },
-  greeting: {
-    fontSize: 14,
-    marginBottom: 2,
+  logo: {
+    width: "100%",
+    height: 140,
+    marginBottom: 12,
   },
   pageTitle: {
-    fontSize: 28,
-    fontWeight: "800",
-    letterSpacing: -0.5,
+    fontSize: 22,
+    fontWeight: "700",
+    letterSpacing: -0.3,
   },
   sectionHeader: {
     fontSize: 13,
