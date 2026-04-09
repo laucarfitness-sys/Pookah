@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "UKydFavVuowInevj_j3Ov"
+uri = "file://artifacts/yoga-studio/assets/images/icon.png"
+type = "image"
+title = "yoga studio app icon"

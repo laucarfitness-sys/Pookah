@@ -16,6 +16,21 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Yoga Studio Booking (mobile app)
+- **Path**: `artifacts/yoga-studio/`
+- **Type**: Expo (React Native)
+- **Preview path**: `/`
+- **Features**:
+  - Home screen: upcoming yoga classes grouped by date, displayed as cards with style, level, instructor, time, spots
+  - Class detail screen: full class info with Book/Cancel button, haptic feedback, animated button
+  - Profile screen: booked classes list with cancel option
+  - AsyncStorage-backed bookings (persists across sessions)
+  - Two tabs: Classes + Profile (NativeTabs on iOS 26+, classic Tabs fallback)
+- **Data**: Static class schedule in `data/classes.ts` (8 classes across 4 days)
+- **State**: `context/BookingsContext.tsx` wraps all screens with AsyncStorage persistence
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
