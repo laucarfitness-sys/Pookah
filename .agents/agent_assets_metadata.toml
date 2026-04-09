@@ -6,3 +6,21 @@ id = "UKydFavVuowInevj_j3Ov"
 uri = "file://artifacts/yoga-studio/assets/images/icon.png"
 type = "image"
 title = "yoga studio app icon"
+
+[[generated]]
+id = "zkgdntjOwNhHbo1nR5Onh"
+uri = "file://attached_assets/icon_option_a.png"
+type = "image"
+title = "icon option A sage green goose"
+
+[[generated]]
+id = "SniMnQeeqTQ3j1rJBsJg4"
+uri = "file://attached_assets/icon_option_b.png"
+type = "image"
+title = "icon option B lavender goose"
+
+[[generated]]
+id = "H8imddHmVI8_kObh8LNL9"
+uri = "file://attached_assets/icon_option_c.png"
+type = "image"
+title = "icon option C terracotta goose"
